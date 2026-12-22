@@ -17,7 +17,7 @@ Updated monthly from NHTSA's recall files.
 One row per recall.
 
 - `recall_number`, `year`, `report_date`: NHTSA's number, the year in it, and the day the maker's report arrived. To look a recall up, add its number to `https://www.nhtsa.gov/recalls?nhtsaId=`.
-- `type`: vehicle, equipment, tire, child seat, or other (64 campaigns).
+- `type`: vehicle, equipment, tire, child seat, or other (64 campaigns NHTSA leaves out of its vehicle totals; it called some "safety improvement" campaigns, not recalls).
 - `maker`, `manufacturer`: a tidy name for each large maker, and the company name as filed.
 - `makes`, `model_year_from`, `model_year_to`: what was recalled.
 - `units`: vehicles or items potentially affected.
