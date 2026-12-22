@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/RCL.txt",
+      "bytes": 3053,
+      "sha256": "3438cc7e4131efa401dfe6437dbe035607e092c129155dfb411d459d58802203"
+    },
+    {
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip",
+      "bytes": 7373416,
+      "sha256": "9030af9882e4a8bb903067f4d69bdd32dffeaa7924f1a0bfd63e67d038c636ce"
+    },
+    {
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
+      "bytes": 15209536,
+      "sha256": "7d88133ed2febcf178c2eda788fec581ea0be8cefccb1c00ec0aae8f6a59177d"
+    },
+    {
+      "url": "https://datahub.transportation.gov/resource/6axg-epim.json?%24select=nhtsa_id%2Csubject%2Cpotentially_affected%2Ccompletion_rate&%24order=nhtsa_id&%24limit=100000",
+      "bytes": 3454249,
+      "sha256": "16233f8a902f86c710d4807368e654b1979ebeb2a1e5a14782e057da22aa73f1"
+    }
+  ]
+}
