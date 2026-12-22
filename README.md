@@ -38,13 +38,15 @@ Vehicle recalls and vehicles by maker and year. Makers that never recalled 100,0
 
 - **Potentially affected, not faulty.** A recall covers every vehicle that might have the problem.
 - **Don't add equipment to vehicles.** When a part such as an air bag is recalled, its supplier and the carmakers may each file a recall.
+- **A vehicle recalled twice counts twice.** Of Ford's 146 recalls in 2025, 43 mention an earlier one.
+- **Older reports give other totals for the peak.** Figures of 51 to 64 million were reported at the time for 2014 to 2016. The files now add up to about 50 million for each year.
 - **Totals aren't adjusted for size.** Makers with more cars on the road have more to recall.
 - **Makers are grouped by company.** Chrysler includes DaimlerChrysler, Fiat Chrysler and Stellantis, and NHTSA files old American Motors recalls under it. Volkswagen includes Audi; Porsche, Hyundai and Kia are separate.
 - **Some early recalls are split.** Up to 2002 NHTSA sometimes gave one problem several numbers, one for each brand or company.
 
 ## Source and licence
 
-Source: National Highway Traffic Safety Administration, recalls flat files [up to 2009](https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip) and [since 2010](https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip). The subject line and repair rate come from [Recalls Data](https://datahub.transportation.gov/d/6axg-epim) on the US Department of Transportation's data portal. Retrieved 23 December 2026. The flat files repeat each recall for every model and year; here each counts once. Vehicle totals for 2001 to 2021 match NHTSA's 2021 annual report to within 1%.
+Source: National Highway Traffic Safety Administration, recalls flat files [up to 2009](https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip) and [since 2010](https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip). The subject line and repair rate come from [Recalls Data](https://datahub.transportation.gov/d/6axg-epim) on the US Department of Transportation's data portal. Retrieved 23 December 2026. The flat files repeat each recall for every model and year; here each counts once. Vehicle totals for 2001 to 2021 match NHTSA's 2021 annual report to within 1%, as read in [a copy of its table](https://truedrivingcost.com/articles/vehicle-recall-statistics-by-year), because NHTSA's own site blocks scripts.
 
 Licence: US public domain. The portal lists the data as "Public Domain U.S. Government", and US law says "Copyright protection under this title is not available for any work of the United States Government" ([17 U.S.C. 105](https://www.law.cornell.edu/uscode/text/17/105)). Please credit NHTSA. Reshaped by DataHub; NHTSA does not endorse this copy.
 

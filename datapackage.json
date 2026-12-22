@@ -153,7 +153,7 @@
           {
             "name": "subject",
             "type": "string",
-            "description": "NHTSA's one-line subject, in its own spelling and capitals. Since mid-2011 it says what may go wrong; before that it mostly names the part."
+            "description": "NHTSA's one-line subject, in its own spelling and capitals. Since about September 2012 it often says what may go wrong; before that it mostly names the part."
           },
           {
             "name": "initiated_by",
@@ -484,7 +484,7 @@
     {
       "name": "makers-2025",
       "title": "Ford recalled 12.9 million vehicles in 2025, 44% of the US total",
-      "description": "The twelve makers with the most vehicles recalled in the US in 2025, the latest full year. Ford's 146 recalls covered four times as many vehicles as Toyota's 15, the next largest. Totals count every vehicle a recall may affect, faulty or not, and are not adjusted for how many each maker has sold.",
+      "description": "The twelve makers with the most vehicles recalled in the US in 2025, the latest full year. Ford's 146 recalls covered four times as many vehicles as Toyota's 15, the next largest. Totals count every vehicle a recall may affect, faulty or not, and count it again if it is recalled again. They are not adjusted for how many each maker has sold.",
       "resources": [
         "by-maker"
       ],
