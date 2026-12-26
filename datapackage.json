@@ -455,13 +455,15 @@
                 "filter": "datum.yr === 1981 || datum.yr === 2004 || datum.yr === 2015 || datum.yr === datum.newest"
               },
               {
-                "calculate": "datum.yr === 1981 ? '30m in 1981' : datum.yr === 2004 ? '31m in 2004' : datum.yr === 2015 ? '50m a year, 2014 to 2016' : format(datum.m, '.0f') + 'm so far'",
+                "calculate": "datum.yr === 1981 ? '30m in 1981' : datum.yr === 2004 ? '31m in 2004' : datum.yr === 2015 ? '50m a year, 2014 to 2016' : [format(datum.m, '.0f') + 'm', 'so far']",
                 "as": "lab"
               }
             ],
             "mark": {
               "type": "text",
-              "dy": -10,
+              "dy": {
+                "expr": "datum.yr === datum.newest ? -25 : -10"
+              },
               "fontSize": 13,
               "fontWeight": "bold",
               "color": "#111827",
@@ -469,7 +471,7 @@
                 "expr": "datum.yr === datum.newest ? 'right' : 'center'"
               },
               "dx": {
-                "expr": "datum.yr === datum.newest ? 8 : 0"
+                "expr": "datum.yr === datum.newest ? 8 : datum.yr === 2015 ? -16 : 0"
               }
             },
             "encoding": {
